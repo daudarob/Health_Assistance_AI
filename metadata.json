@@ -1,0 +1,9 @@
+
+{
+  "name": "HealthGuard Symptom Assistant",
+  "description": "A supportive virtual health assistant designed to help you reflect on symptoms, providing non-diagnostic guidance and safety-first recommendations.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
